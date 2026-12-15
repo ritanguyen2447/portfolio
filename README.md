@@ -27,7 +27,7 @@ Each one starts with a business question and ends with a recommendation.
 - **Tools:** SQL (DuckDB: CTEs, window functions), Python (pandas, matplotlib)
 
 ## About me
-B.S. Business Analytics & Supply Chain Operations Management, UIC. Former Carrier Performance Analyst intern at CJ Logistics.
+B.S. Information & Decision Sciences (Supply Chain & Operations Management, Business Analytics), UIC. Former Carrier Performance Analyst Intern at CJ Logistics America.
 Chicago-based, open to relocation.
 
 **Skills:** SQL (MySQL, DuckDB) · Excel · Tableau · Power BI · Python · Oracle ERP · VBA
