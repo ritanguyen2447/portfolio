@@ -1,0 +1,13 @@
+{
+  "name": "Carrier Scorecard",
+  "dataColors": ["#1F5FA8", "#C0392B", "#9AA0A6", "#2E8B57", "#E0A030", "#6A4C93", "#5DADE2", "#7F8C8D"],
+  "good": "#2E8B57",
+  "neutral": "#E0A030",
+  "bad": "#C0392B",
+  "maximum": "#2E8B57",
+  "center": "#F5F5F5",
+  "minimum": "#C0392B",
+  "background": "#FFFFFF",
+  "foreground": "#252423",
+  "tableAccent": "#1F5FA8"
+}
