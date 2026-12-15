@@ -1,0 +1,9 @@
+carrier,shipments,otd_pct,tender_accept_pct,claim_rate_pct,cost_index,composite_score,tier
+Carrier A,3838,94.6,95.8,0.34,1.025,78.6,Strategic
+Carrier H,2599,92.8,97.3,0.38,1.034,74.7,Strategic
+Carrier C,1667,96.9,98.5,0.48,1.121,72.1,Strategic
+Carrier E,3136,92.1,93.6,0.7,1.001,65.3,Core
+Carrier G,2952,87.4,91.6,0.75,0.955,56.8,Core
+Carrier F,2163,88.0,94.6,0.55,1.033,56.1,Core
+Carrier D,2845,90.2,85.1,0.74,0.99,49.1,Core
+Carrier B,4800,79.6,90.5,1.06,0.938,33.0,Probation
