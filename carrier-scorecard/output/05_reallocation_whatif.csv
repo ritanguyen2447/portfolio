@@ -3,15 +3,15 @@ destination,mode,from_carrier,to_carrier,shipments_moved,from_otd_pct,to_otd_pct
 "Indianapolis, IN",FTL,Carrier B,Carrier A,245,78.8,96.8,44.0,167212.0,184111.0,16899.0
 "St. Louis, MO",LTL,Carrier B,Carrier A,226,80.5,98.8,41.0,52692.0,64251.0,11560.0
 "Milwaukee, WI",FTL,Carrier B,Carrier A,250,82.0,95.2,33.0,108923.0,117385.0,8462.0
-"Indianapolis, IN",LTL,Carrier B,Carrier E,250,81.2,93.4,31.0,51325.0,51028.0,-297.0
 "Atlanta, GA",LTL,Carrier B,Carrier A,140,71.4,93.6,31.0,44632.0,51428.0,6796.0
+"Indianapolis, IN",LTL,Carrier B,Carrier E,250,81.2,93.4,31.0,51325.0,51028.0,-297.0
 "Columbus, OH",FTL,Carrier B,Carrier A,182,79.1,95.2,29.0,207782.0,230760.0,22977.0
 "Atlanta, GA",FTL,Carrier B,Carrier H,126,73.0,95.0,28.0,271217.0,302058.0,30841.0
 "Detroit, MI",FTL,Carrier B,Carrier A,215,80.9,93.8,28.0,205626.0,226273.0,20647.0
 "Columbus, OH",LTL,Carrier B,Carrier E,195,80.0,94.0,27.0,47256.0,48575.0,1320.0
 "St. Louis, MO",FTL,Carrier B,Carrier D,196,78.1,92.1,27.0,195031.0,210178.0,15147.0
-"Kansas City, MO",LTL,Carrier B,Carrier E,156,75.6,92.2,26.0,40502.0,36513.0,-3989.0
 "Detroit, MI",LTL,Carrier B,Carrier E,205,80.0,92.8,26.0,47135.0,47031.0,-103.0
+"Kansas City, MO",LTL,Carrier B,Carrier E,156,75.6,92.2,26.0,40502.0,36513.0,-3989.0
 "Philadelphia, PA",FTL,Carrier B,Carrier G,123,71.5,92.4,26.0,275541.0,285108.0,9568.0
 "Minneapolis, MN",FTL,Carrier B,Carrier A,187,81.3,94.5,25.0,237595.0,266644.0,29049.0
 "Kansas City, MO",FTL,Carrier B,Carrier G,175,82.9,96.1,23.0,273216.0,279967.0,6751.0

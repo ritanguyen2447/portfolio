@@ -24,7 +24,7 @@ alternatives AS (
     SELECT p.destination, p.mode, p.carrier AS from_carrier,
            a.carrier AS to_carrier, a.otd AS to_otd, a.cost_index AS to_cost_index,
            ROW_NUMBER() OVER (PARTITION BY p.destination, p.mode, p.carrier
-                              ORDER BY a.cost_index, a.otd DESC) AS rn
+                              ORDER BY a.cost_index, a.otd DESC, a.carrier) AS rn
     FROM problems p
     JOIN lane_carrier a
       ON a.destination = p.destination AND a.mode = p.mode
@@ -45,4 +45,4 @@ FROM problems p
 JOIN alternatives alt
   ON alt.destination = p.destination AND alt.mode = p.mode
  AND alt.from_carrier = p.carrier AND alt.rn = 1
-ORDER BY late_shipments_avoided DESC;
+ORDER BY late_shipments_avoided DESC, p.destination, p.mode, p.carrier;

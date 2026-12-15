@@ -21,4 +21,4 @@ FROM lane_carrier lc
 JOIN lane_avg la USING (destination, mode)
 WHERE lc.shipments >= 30
   AND lc.otd - la.lane_otd <= -0.08
-ORDER BY gap_pts;
+ORDER BY gap_pts, lc.destination, lc.mode, lc.carrier;

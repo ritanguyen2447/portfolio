@@ -6,8 +6,8 @@ destination,mode,carrier,shipments,carrier_otd_pct,lane_otd_pct,gap_pts
 "Denver, CO",LTL,Carrier G,61,68.9,82.5,-13.7
 "Kansas City, MO",LTL,Carrier B,156,75.6,88.6,-13.0
 "St. Louis, MO",FTL,Carrier B,196,78.1,90.9,-12.8
-"Indianapolis, IN",FTL,Carrier B,245,78.8,90.3,-11.5
 "Columbus, OH",FTL,Carrier B,182,79.1,90.7,-11.5
+"Indianapolis, IN",FTL,Carrier B,245,78.8,90.3,-11.5
 "Philadelphia, PA",LTL,Carrier B,124,79.0,90.2,-11.1
 "Denver, CO",FTL,Carrier B,112,75.9,86.5,-10.6
 "Phoenix, AZ",FTL,Carrier B,74,79.7,90.0,-10.3
@@ -18,8 +18,8 @@ destination,mode,carrier,shipments,carrier_otd_pct,lane_otd_pct,gap_pts
 "Detroit, MI",LTL,Carrier B,205,80.0,88.8,-8.8
 "Detroit, MI",FTL,Carrier B,215,80.9,89.6,-8.7
 "Columbus, OH",LTL,Carrier B,195,80.0,88.4,-8.4
-"St. Louis, MO",LTL,Carrier B,226,80.5,88.8,-8.3
-"Minneapolis, MN",FTL,Carrier G,111,81.1,89.4,-8.3
 "Los Angeles, CA",FTL,Carrier B,61,78.7,87.0,-8.3
+"Minneapolis, MN",FTL,Carrier G,111,81.1,89.4,-8.3
+"St. Louis, MO",LTL,Carrier B,226,80.5,88.8,-8.3
 "Indianapolis, IN",LTL,Carrier B,250,81.2,89.3,-8.1
 "Minneapolis, MN",FTL,Carrier B,187,81.3,89.4,-8.1
